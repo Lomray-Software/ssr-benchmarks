@@ -27,20 +27,20 @@
     "@lomray/eslint-config": "7.0.0",
     "@lomray/eslint-config-react": "7.0.0",
     "@lomray/prettier-config": "3.0.0",
-    "@types/node": "22.20.1",
-    "@types/react": "19.2.18",
-    "@types/react-dom": "19.2.7",
-    "eslint": "10.10.0",
-    "prettier": "3.9.6",
+    "@types/node": "22.20.7",
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
+    "eslint": "10.17.0",
+    "prettier": "3.10.3",
     "typescript": "6.0.3",
-    "typescript-eslint": "8.69.0",
-    "globals": "17.12.0",
-    "playwright": "1.63.0",
-    "parse5": "8.0.1"
+    "typescript-eslint": "8.77.0",
+    "globals": "17.15.1",
+    "playwright": "1.66.1",
+    "parse5": "8.1.1"
   },
   "prettier": "@lomray/prettier-config",
   "overrides": {
-    "react": "19.2.8",
-    "react-dom": "19.2.8"
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
   }
 }

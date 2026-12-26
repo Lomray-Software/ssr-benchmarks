@@ -22,7 +22,7 @@ The markers `data-bench-counter`, `data-bench-immediate`, `data-bench-pending`, 
 
 Every framework supports the required streaming workload; no app awaits the deferred field before sending its shell. Compiler, minifier, chunk splitting, compression, and server adapter defaults are retained. The Vike streaming setting and Next request-time rendering opt-in implement the specification, rather than tune performance.
 
-All workspaces pin the same installed `react` and `react-dom` versions (19.2.8). Next also embeds its own React implementation for App Router; its bundled version is recorded as `environment.nextBundledReact`. Identical installed dependencies do not imply identical internal framework renderers. Versions are locked, not updated during a run.
+All workspaces pin the same installed `react` and `react-dom` versions (19.3.1). Next also embeds its own React implementation for App Router; its bundled version is recorded as `environment.nextBundledReact`. Identical installed dependencies do not imply identical internal framework renderers. Versions are locked, not updated during a run.
 
 ## Correctness
 
